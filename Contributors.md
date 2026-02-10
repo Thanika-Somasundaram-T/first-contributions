@@ -996,6 +996,7 @@ Naman Malik
 - [Liquuid1](https://github.com/Liquuid1)
 - [LiuSam](https://www.youtube.com/CommitKU)
 - [Livia Neto](https://github.com/LiviaNeto)
+- [Thanika Somasundaram Thillaikumar] (https://github.com/Thanika-Somasundaram-T)
 - [Lohith Arcot](https://github.com/LohithArcot)
 - Buffed Fingers
 - [Loic Hounyovi](https://github.com/mechakc)
